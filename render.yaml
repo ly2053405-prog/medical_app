@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix: Medical Archive Dashboard_V3",
+  "description": "An AI-powered Medical History Archiving and Case Log Manager that organizes and tracks medical events over time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
